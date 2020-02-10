@@ -11,6 +11,6 @@ The following routes, defined in App, will render components between `NavBar` an
 | Routes        | Rendered Component           |
 | :------------- | :------------- |
 | `/` | `Greeting`, `SpotIndex`      |
-| `/spots/:spotId` | `SpotDetail`, `ReviewIndex`      |
+| `/spots/:spotId` | `SpotDetail`, `ReviewIndex`, `BookingForm`      |
 | `/bookings` | `BookingsIndex`    |
 | `/search/results` | `SearchResultsIndex`, `SearchResultsIndexItem`      |
