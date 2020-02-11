@@ -8,5 +8,5 @@ Welcome to the airbnb_clone wiki!
 
 **Roles** 
 * Kieran – `Map`, `Search`
-* Elizabeth – `LoginForm`, `SignUp`
-* Karen – `SpotIndex`, `ReviewForm`, `BookingForm`
+* Elizabeth – `LoginForm`, `SignUp`, `NavBar`
+* Karen – `SpotIndex`, `ReviewForm`, `ReviewForm`, `BookingForm`
