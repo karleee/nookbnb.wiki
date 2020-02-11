@@ -6,7 +6,7 @@ Welcome to the airbnb_clone wiki!
 * [Sample State](https://github.com/karleee/airbnb_clone/wiki/Sample-State)
 * [Schema](https://github.com/karleee/airbnb_clone/wiki/Schema)
 
-Roles 
+**Roles** 
 * Kieran – `Map`, `Search`
 * Elizabeth – `LoginForm`, `SignUp`
 * Karen – `SpotIndex`, `BookingForm`
