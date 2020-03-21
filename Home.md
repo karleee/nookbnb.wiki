@@ -1,4 +1,4 @@
-Welcome to the airbnb_clone wiki!
+Visit [Nookbnb's homepage](https://nookbnb.herokuapp.com/#/) to see the latest version.
 
 * [Backend Routes](https://github.com/karleee/airbnb_clone/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/karleee/airbnb_clone/wiki/Frontend-Routes)
