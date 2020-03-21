@@ -4,9 +4,8 @@ The components are organized as follows:
   * App
     * NavBar
     * Main Component
-    * Footer
 
-The following routes, defined in App, will render components between `NavBar` and `Footer`.
+The following routes, defined in App, will render components after the `NavBar`.
 
 | Routes        | Rendered Component           |
 | :------------- | :------------- |
